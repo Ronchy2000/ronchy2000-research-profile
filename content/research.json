@@ -30,11 +30,13 @@
         "title": "Multi-agent Reinforcement Learning with Communication",
         "period": "Jul. – Oct. 2026",
         "role": "Research Assistant (RA) · HKUST(GZ)",
-        "summary": "Research assistant at the Hong Kong University of Science and Technology (Guangzhou) after completing the master's degree, focusing on multi-agent reinforcement learning with communication.",
+        "summary": "As a research assistant at the Hong Kong University of Science and Technology (Guangzhou), I studied how agents choose whom to communicate with as teams grow. Our paper on Decision-Dependency Communication (D2C) was accepted for publication in the Findings of AAMAS 2027.",
         "bullets": [
-          "Research focus: the integration of inter-agent communication and multi-agent policy learning for cooperative decision-making."
+          "D2C uses conditional mutual information to estimate how much each agent’s information helps others make decisions. Agents that depend on each other form dynamic groups.",
+          "Aggregating the same dependency matrix across groups determines where to route messages. Each receiving group selects the information it needs from individual senders.",
+          "On cooperative MARL benchmarks across team sizes, D2C achieved the best overall performance among the methods tested."
         ],
-        "tags": ["MARL", "Communication"]
+        "tags": ["MARL", "Hierarchical Communication", "D2C"]
       },
       {
         "title": "Intelligent Swarm Pursuit-Evasion under Incomplete Information",
@@ -134,11 +136,13 @@
         "title": "融合通信机制的多智能体强化学习",
         "period": "2026.07 – 2026.10",
         "role": "研究助理（RA）· 香港科技大学（广州）",
-        "summary": "硕士毕业后，在香港科技大学（广州）HKUST(GZ) 担任研究助理，研究方向为结合智能体通信的多智能体强化学习（MARL with Communication）。",
+        "summary": "在香港科技大学（广州）担任研究助理期间，研究智能体在团队规模扩大时如何选择通信对象。相关论文提出了基于决策依赖的分层通信方法（D2C），已获 Findings of AAMAS 2027 录用。",
         "bullets": [
-          "围绕协同决策，研究智能体间的通信机制与多智能体策略学习的结合。"
+          "用条件互信息估计一个智能体的信息对另一个智能体决策的帮助程度，构建决策依赖矩阵，并将相互依赖的智能体动态分组。",
+          "按组汇总同一矩阵中的依赖关系，确定组间消息的传递方向。接收组再从发送组各成员提供的信息中选取所需内容。",
+          "在不同团队规模的协作式多智能体强化学习基准测试中，D2C 的综合表现优于其他参评方法。"
         ],
-        "tags": ["MARL", "智能体通信"]
+        "tags": ["MARL", "分层通信", "D2C"]
       },
       {
         "title": "不完全信息条件下智能群体追逃博弈算法研究",

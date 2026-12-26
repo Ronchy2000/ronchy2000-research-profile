@@ -19,6 +19,16 @@
   "en": {
     "entries": [
       {
+        "id": "C.2",
+        "type": "C",
+        "title": "Learning Hierarchical Multi-Agent Communication from Decision Dependency",
+        "authors": "Rongqi Lu*, Xinren Zhang, Jiadong Yu",
+        "venue": "Findings of AAMAS 2027",
+        "year": "2027",
+        "tags": ["MARL", "Hierarchical Communication", "D2C"],
+        "notes": "Accepted for publication."
+      },
+      {
         "id": "J.1",
         "type": "J",
         "title": "Cooperative Pursuit Strategies for Low-Altitude UAV Swarms under Field-of-View and Communication Constraints",
@@ -73,6 +83,16 @@
   },
   "zh": {
     "entries": [
+      {
+        "id": "C.2",
+        "type": "C",
+        "title": "Learning Hierarchical Multi-Agent Communication from Decision Dependency",
+        "authors": "Rongqi Lu*, Xinren Zhang, Jiadong Yu",
+        "venue": "Findings of AAMAS 2027",
+        "year": "2027",
+        "tags": ["MARL", "分层通信", "D2C"],
+        "notes": "已录用。"
+      },
       {
         "id": "J.1",
         "type": "J",
